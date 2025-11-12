@@ -1,0 +1,48 @@
+.blog{
+  display: flex;
+}
+.blog-nav {
+  height: 50px;
+  background-color: #282c34;
+  margin: 0;
+  text-align: center;
+  padding: 5px;
+  
+}
+.blog-header {
+  background-color: #61dafb;
+  height: 80vh;
+  width: 20%;
+ 
+  
+}
+.blog-main {
+  height: 80vh;
+  width: 80%;
+  background-color: grey;
+}
+.btn{
+  background-color: #61dafb;
+  border: none;
+  padding: 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+.mainform{
+  height: 300px;
+  width: 300px;
+  background-color: whitesmoke;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 100px;
+  margin-left: 300px;
+}
+.form{
+ margin-left: 80px; 
+}
+.two{
+  margin-left: 80px;
+  width: 100%;
+}

@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+.blog {
+  display: flex;
+  height: calc(100vh - 50px); 
+}
+
+.blog-nav {
+  height: 50px;
+  background-color: #282c34;
+  text-align: center;
+  padding: 5px;
+}
+
+.blog-header {
+  background-color: #61dafb;
+  width: 20%;
+}
+
+.blog-main {
+  width: 80%;
+  background-color: grey;
+}
+
+.blog-home {
+  height: 100%;
+  width: 100%;
+  background-color: grey;
+}
+
+.btn {
+  background-color: #61dafb;
+  border: none;
+  padding: 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+.photos{
+    display: flex;
+    margin-left: 50px;
+}
+.card{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    margin: 30px;
+    padding: 10px;
+}

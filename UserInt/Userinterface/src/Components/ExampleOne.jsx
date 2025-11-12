@@ -18,7 +18,7 @@ const [coloor, setColoor]= useState("green");
         onChange={(e) => setText(e.target.value)}
         className="input-box"/>
         <input type='color' onChange={e=> setColor(e.target.value)} value={color}></input>
-    </div>
+    </div><br/>
     <div className='input-box2'>
        <input
         type="text"
@@ -27,7 +27,7 @@ const [coloor, setColoor]= useState("green");
         onChange={(e) => setTexxt(e.target.value)}
         className="input-box"/>
       <input type='color' onChange={e=> setColour(e.target.value)} value={colour}></input>
-    </div>
+    </div><br/>
     <div className='input-box3'>
         <input
         type="text"
@@ -36,15 +36,20 @@ const [coloor, setColoor]= useState("green");
         onChange={(e) => setTexxxt(e.target.value)}
         className="input-box"/>
       <input type='color' onChange={e=> setColoor(e.target.value)} value={coloor}></input>
-    </div>
+    </div><br/>
     <button className='sub'>Submit</button>
     </div>
     <div className='box'>
-      <img className="img" src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwufSqNRmU6hFCdwoe2QHPDmp10eZczikTHQ&s' alt='image'></img>
-      <p style={{color:color}}>{text }</p>
-      <p style={{color:colour}}>{texxt}</p>
-      <p style={{color:coloor}}>{texxxt }</p>
+      <div className='box1'>
+      <p style={{color:color}}>{text }</p><br/>
+      <p style={{color:colour}}>{texxt}</p><br/>
+      <p style={{color:coloor}}>{texxxt }</p><br/>
     </div>
+    <div className='img'>
+      <img className="img" src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwufSqNRmU6hFCdwoe2QHPDmp10eZczikTHQ&s' alt='image'></img>
+    </div>
+    </div>
+
     </div>
     </>
   )

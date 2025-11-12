@@ -1,12 +1,13 @@
-
 import './App.css'
-import ExampleOne from './Components/ExampleOne'
-import ExampleTwo from './Components/ExampleTwo'
+//import ExampleOne from './Components/ExampleOne';
+import Example3 from './Components/Example3';
+
+
 
 function App() {
   return (
     <>
-     { <ExampleOne></ExampleOne>}
+      <Example3></Example3>
   
     </>
   )
